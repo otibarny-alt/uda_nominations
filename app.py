@@ -34,6 +34,7 @@ GROUPS = (
 
 
 DEFAULT_SERVICE_URLS = {
+    'UDA_SERIAL_LOOKUP_URL': 'https://uda-voting-system.onrender.com/id-serial-lookup',
     'UDA_ASPIRANT_REGISTRATION_URL': 'https://candidate-registration-system.onrender.com/uda/candidate/register',
     'UDA_GOVERNOR_RESULTS_URL': 'https://gubernatorial-simulation-results.onrender.com/?party_code=UDA',
     'UDA_SENATOR_RESULTS_URL': 'https://senatorial-results-dashboard.onrender.com/?party_code=UDA',
