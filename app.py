@@ -34,6 +34,8 @@ GROUPS = (
 
 
 DEFAULT_SERVICE_URLS = {
+    'UDA_AGENT_ASSIGNMENT_URL': 'https://candidate-registration-system.onrender.com/uda/candidate-access?next=agents',
+    'UDA_ASPIRANT_LIST_URL': 'https://candidate-registration-system.onrender.com/uda/candidate-applicants/login',
     'UDA_VOTER_REGISTRATION_URL': 'https://uda-voting-system.onrender.com/membership',
     'UDA_VERIFICATION_URL': 'https://uda-verification-system.onrender.com/login',
     'UDA_VOTING_URL': 'https://uda-voting-system.onrender.com/terminal-login',
