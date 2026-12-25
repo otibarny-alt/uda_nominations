@@ -34,6 +34,10 @@ GROUPS = (
 
 
 DEFAULT_SERVICE_URLS = {
+    'UDA_VOTER_REGISTRATION_URL': 'https://uda-voting-system.onrender.com/membership',
+    'UDA_VERIFICATION_URL': 'https://uda-verification-system.onrender.com/login',
+    'UDA_VOTING_URL': 'https://uda-voting-system.onrender.com/terminal-login',
+    'UDA_TERMINAL_LICENCES_URL': 'https://uda-voting-system.onrender.com/stream-licences/',
     'UDA_SERIAL_LOOKUP_URL': 'https://uda-voting-system.onrender.com/id-serial-lookup',
     'UDA_ASPIRANT_REGISTRATION_URL': 'https://candidate-registration-system.onrender.com/uda/candidate/register',
     'UDA_GOVERNOR_RESULTS_URL': 'https://gubernatorial-simulation-results.onrender.com/?party_code=UDA',
