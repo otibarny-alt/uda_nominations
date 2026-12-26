@@ -24,6 +24,12 @@ li > * { display: block; padding: .65rem .8rem; border-radius: .4rem; background
 li span { color: #535d54; background: #f2f3ee; }
 small { display: block; }
 a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-offset: 3px; }
+.android-download { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-bottom: 1rem; }
+.android-download > a { display: inline-block; background: #16482e; color: white; padding: .7rem 1rem; border-radius: .5rem; font-weight: 700; }
+.android-download details { margin: 0; }
+.android-download summary { font-size: 1rem; padding: .55rem .8rem; }
+.android-qr { padding: 0 .8rem .8rem; }
+.android-qr img { display: block; width: 160px; height: auto; max-width: 100%; }
 </style>
 </head>
 <body>
@@ -37,6 +43,18 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-off
     <h1>Main Navigation</h1>
   </div>
 </header>
+<div class="android-download">
+  <a href="{{ url_for('static', filename='downloads/UDA_2027_Nominations.apk') }}" download>Download Android App</a>
+  <details>
+    <summary>Download QR code</summary>
+    <div class="android-qr">
+      <a href="{{ url_for('static', filename='UDA_Android_Download_QR.png') }}" download>
+        <img src="{{ url_for('static', filename='UDA_Android_Download_QR.png') }}" alt="QR code for the UDA Android APK download" width="160" height="160">
+        Save QR code
+      </a>
+    </div>
+  </details>
+</div>
 {% for title, entries in groups %}
 <details>
   <summary>{{ title }}</summary>
