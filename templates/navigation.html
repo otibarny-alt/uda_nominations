@@ -50,7 +50,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-off
   </div>
 </header>
 <div class="android-download">
-  <a id="android-apk" href="{{ url_for('static', filename='downloads/UDA_2027_Nominations.apk') }}" download>Download Android App</a>
+  <a target="_blank" rel="noopener noreferrer" id="android-apk" href="{{ url_for('static', filename='downloads/UDA_2027_Nominations.apk') }}" download>Download Android App</a>
   <a class="android-share-action" href="https://wa.me/?text=Download%20UDA%202027%20Nominations%20for%20Android%3A%20https%3A%2F%2Fuda-nominations.onrender.com%2Fstatic%2Fdownloads%2FUDA_2027_Nominations.apk" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
   <button class="android-share-action" id="copy-android-link" type="button">Copy APK link</button>
   <details id="android-qr-options">
@@ -60,7 +60,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-off
       <p>Scan this code with another phone to download the APK.</p>
       <div class="android-share-actions">
         <button class="android-share-action" id="share-android-qr" type="button">Share QR image</button>
-        <a class="android-share-action" id="android-qr-file" href="{{ url_for('static', filename='UDA_Android_Download_QR.png') }}" download>Save QR image</a>
+        <a target="_blank" rel="noopener noreferrer" class="android-share-action" id="android-qr-file" href="{{ url_for('static', filename='UDA_Android_Download_QR.png') }}" download>Save QR image</a>
         <button class="android-share-action" id="scan-android-qr" type="button">Scan a QR code</button>
       </div>
       <small>Choose Bluetooth, Quick Share, WhatsApp, or another available option from your device’s share menu.</small>
@@ -68,7 +68,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-off
         <video id="android-qr-video" autoplay muted playsinline></video>
         <button class="android-share-action" id="stop-android-qr" type="button">Stop scanning</button>
       </div>
-      <a id="scanned-android-link" hidden download>Download scanned APK</a>
+      <a target="_blank" rel="noopener noreferrer" id="scanned-android-link" hidden download>Download scanned APK</a>
     </div>
   </details>
   <span id="android-share-status" role="status"></span>
@@ -78,7 +78,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #946200; outline-off
   <summary>{{ title }}</summary>
   <ul>
     {% for label, url in entries %}
-    <li>{% if url %}<a href="{{ url }}">{{ label }}</a>{% else %}<span>{{ label }}<small>Awaiting service setup</small></span>{% endif %}</li>
+    <li>{% if url %}<a target="_blank" rel="noopener noreferrer" href="{{ url }}">{{ label }}</a>{% else %}<span>{{ label }}<small>Awaiting service setup</small></span>{% endif %}</li>
     {% endfor %}
   </ul>
 </details>
